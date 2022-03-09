@@ -1,6 +1,8 @@
 * Linear list ex: for loops, enhanced for-loops
 * Non-linear list accessed by keys 
 
+![image](https://user-images.githubusercontent.com/89210546/157494368-782fa878-ff1a-430e-905a-c6cada424874.png)
+
 Imperative vs Procedural --> use flowchart diagrams bc its more focused on procedure
 Procedural - removing repetitive blocks from sequence of code (enhancing imperative paradigm, improving its quality) ex reusing code (loops, etc)  -- bunch of functions put together 
 Imperative - keeping sequence of steps of the code (ex phone tree bc you're going off a sequence based on choice) 
