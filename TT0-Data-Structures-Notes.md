@@ -1,5 +1,6 @@
+----------------------------------------------------------------------------------------------------------------------------------------------
 
-# Linear vs Non-Linear Lists
+## Linear vs Non-Linear Lists
 * Linear list ex: for loops, enhanced for-loops
 * Non-linear list accessed by keys 
 
@@ -7,9 +8,10 @@
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-# Imperative vs Procedural --> use flowchart diagrams bc its more focused on procedure
+## Imperative vs Procedural vs OOP Programming
 
-Procedural is a type of imperative programming.
+Note: Procedural is a type of imperative programming. Use flowchart diagrams bc they're more focused on procedure. Example:
+![image](https://user-images.githubusercontent.com/89210546/157569808-2d83674a-d189-460e-b6f1-f148319da472.png)
 
 ### Procedural:
 - removing repetitive blocks from sequence of code; bunch of functions put together
@@ -23,11 +25,12 @@ Procedural is a type of imperative programming.
 ### OOP:
 - OOP knows some of your key properties and then solves your problem 
 - Think like this: I have an object, this is how it interacts w/ the world
-- use UML diagrams bc its more focused on properties 
+- use UML diagrams bc its more focused on properties. Example: 
 
+![image](https://user-images.githubusercontent.com/89210546/157569887-8385823a-751b-4c8f-9e01-6b53f5be97d0.png)
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
-# Other Great Stuff to Know
+## Other Great Stuff to Know
 
 ### Arrays vs Hashmaps 
 Arrays: 
