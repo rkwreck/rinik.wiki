@@ -1,10 +1,10 @@
 Quick Links:
 
-Challenge 1: [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-1-menu)
+Challenge 1 (attempted): [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-1-menu)
 
-Challenge 2: [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-2-pass-by-value--int-by-value)
+Challenge 2 (complete): [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-2-pass-by-value--int-by-value)
 
-Challenge 3: [Link]
+Challenge 3 (complete): [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-3-print-matrix-keypad--number-systems)
 
 ## Challenge 1: Menu
 
