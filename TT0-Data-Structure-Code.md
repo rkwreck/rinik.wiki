@@ -1,6 +1,9 @@
 Quick Links:
+
 Challenge 1: [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-1-menu)
-Challenge 2: [Link]
+
+Challenge 2: [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-Structure-Code#challenge-2-pass-by-value--int-by-value)
+
 Challenge 3: [Link]
 
 ## Challenge 1: Menu
