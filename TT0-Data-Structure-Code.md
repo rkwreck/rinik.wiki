@@ -13,205 +13,152 @@ Challenge 3 (complete): [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-St
 **Status:** Attempted
 
 ```java
-import java.util.Scanner; //java library for user input
-import java.util.*;
-//hashmap;
-//import java.util; 
+package src;
 
-/** Main - entry point class for this project
-1.'C' and Java have a main function/method that is the ENTRY into code execution. Both languages need a file to contain that ENTRY method/function.  Common convention for 'C': main.c.  Convention for Java: Main.java.
-2. Replit requires a "Main.java" file and a main class ("public Class Main").  Inside the class it expects a method named "public static void main(String[] args)"."
-3. Conventions and structures are part of a programming language and the tools you use.  Python people like to pick on these Java conventions, saying they are difficult.  What do you think? 
-*/
-public class Main {   //Everything in Java is inside a class, Squigs, Squigalies, or Curly brackets denote a code block in Java.  This is the beginning of class code block.
+import java.util.HashMap;
+import java.util.Map;
+import java.util.Scanner;
 
-    /** main - entry point method for this project
-    main is the entry or pri·mor·di·al code block for Java
-    */
-   
-   public static MyMethod[] methods() {
-	return new MyMethod[]{
-	        new MyMethod_0(),
-	        new MyMethod_1(),
-	        new MyMethod_2(),
-		new MyMethod_3(),
-		new MyMethod_4(),
-		new MyMethod_5(),
-		new MyMethod_6(),
-		new MyMethod_7(),
+/**
+ * Menu: custom implementation
+ * @author     John Mortensen
+ *
+ * Uses String to contain Title for Option
+ * Uses Runnable to store Class-Method to be run when Title is selected
+ */
 
-	};
-    }
-    
-   
-    static public void main(String[] args)  {  // open squig begins the method
-        methods();
-        menu(); // 'coder' defined method/function call to a different code block
-    } // close squig ends the method.  What did this method do?
+// The Menu Class has a HashMap of Menu Rows
+public class Menu {
+    // Format
+    // Key {0, 1, 2, ...} created based on order of input menu
+    // Value {MenuRow0, MenuRow1, MenuRow2,...} each corresponds to key
+    // MenuRow  {<Exit,Noop>, Option1, Option2, ...}
+    Map<Integer, MenuRow> menu = new HashMap<>();
 
     /**
-     * menu - method that is activated by main, this will perform Java code
+     *  Constructor for Menu,
+     *
+     * @param  rows,  is the row data for menu.
      */
-    public static void menu() {
-        //Primitive types: AP CSA Unit 1 
-        int selection;  //user selection variable of type Inteteger
-
-        //Using a Class: AP CSA Unit 2
-        //Scanner is well know Java class for text based input
-        Scanner scan = new Scanner(System.in);  //defining an object to scan/get input from user, notice the use of "new", this means you are making an object of type Scanner.
-
-        //System.out.println -  A Class or Static method call that is used to output a message to the terminal.  
-        //The block of outputs below is used to present a menu to the user. 
-        System.out.println("-------------------------\n");
-        System.out.println("Choose from these choices");
-        System.out.println("-------------------------\n");
-        System.out.println("1 - Hello");
-        System.out.println("2 - Printy");
-        System.out.println("3 - Loopy");
-        System.out.println("4 - Classy Print");
-        System.out.println("5 - Classy Poem");
-        System.out.println("6 - Binary");
-        System.out.println("7 - Termy");
-        System.out.println("0 - Quit");
-
-        //Using Scanner Class to get integer as input
-        selection = scan.nextInt();  //Using nextInt() method to get an integer value
-        MyMethod[selection].run();
-
-        //Control Statements: AP CSA Unit 3
-        //Switch or Switch/Case is used to evaluate the input and execute the case that matches the selection.
-        /*
-        switch (selection) {
-            case 0:
-                return;
-            case 1:
-                //Prints message to console/terminal
-                System.out.println("Hello, World of Monkeys!");
-                break;
-            case 2:
-                //Using a Class: AP CSA Unit 2
-                //Run Printy main method with null parameter
-                Printy.main(null);
-                break;
-            case 3:
-                //Using a Class: AP CSA Unit 2
-                //Run MonkeyLoop() constructor and run a method from temporary object, defined in class
-                new MonkeyLoop().printPoem();
-                break;
-            case 4:
-                //Using a Class: AP CSA Unit 2
-                //Run MonkeyList() constructor and run a method from temporary object, defined in class
-                new MonkeyList().print();
-                break;
-            case 5:
-                //Using a Class: AP CSA Unit 2
-                //Create object to run methods from Classy.java
-                MonkeyList ml = new MonkeyList();
-                ml.print();
-                ml.printPoem();
-                break;
-
-            case 6:
-                //Using a Class: AP CSA Unit 2
-                //Run Biny main method with null parameter
-                Biny.main(null);
-                break;
-
-            case 7:
-                //Run Termy main method with null parameter
-                Termy.main(null);
-                break;
-                    
-            default:
-                //Prints error message from console
-                System.out.println("Unexpected choice, try again.");
+    public Menu(MenuRow[] rows) {
+        int i = 0;
+        for (MenuRow row : rows) {
+            // Build HashMap for lookup convenience
+            menu.put(i++, new MenuRow(row.getTitle(), row.getAction()));
         }
-        */
+    }
 
-        //Recursion: AP CSA requirement 10 
-        //Calling the menu() method inside of the menu() code block is called recursion.
-        //Using recursion we provide the ability to stay in program and select and additional option.
-        //Repeating an operation is often called iteration.  Recursion is a special form of iteration.
-        menu();
+    /**
+     *  Get Row from Menu,
+     *
+     * @param  i,  HashMap key (k)
+     *
+     * @return  MenuRow, the selected menu
+     */
+    public MenuRow get(int i) {
+        return menu.get(i);
+    }
+
+    /**
+     *  Iterate through and print rows in HashMap
+     */
+    public void print() {
+        for (Map.Entry<Integer, MenuRow> pair : menu.entrySet()) {
+            System.out.println(pair.getKey() + " ==> " + pair.getValue().getTitle());
+        }
+    }
+
+    /**
+     *  To test run Driver
+     */
+    public static void main(String[] args) {
+        Driver.main(args);
     }
 
 }
 
-class MyMethod{
-    public void run()
-    { 
-        return;
+// The MenuRow Class has title and action for individual line item in menu
+class MenuRow {
+    String title;       // menu item title
+    Runnable action;    // menu item action, using Runnable
+
+    /**
+     *  Constructor for MenuRow,
+     *
+     * @param  title,  is the description of the menu item
+     * @param  action, is the run-able action for the menu item
+     */
+    public MenuRow(String title, Runnable action) {
+        this.title = title;
+        this.action = action;
+    }
+
+    /**
+     *  Getters
+     */
+    public String getTitle() {
+        return this.title;
+    }
+    public Runnable getAction() {
+        return this.action;
+    }
+
+    /**
+     *  Runs the action using Runnable (.run)
+     */
+    public void run() {
+        action.run();
     }
 }
 
-class MyMethod_0 extends MyMethod
-{
-    public void run()
-    {
-        return;
-    }
-}
+// The Main Class illustrates initializing and using Menu with Runnable action
+class Driver {
+    /**
+     *  Menu Control Example
+     */
+    public static void main(String[] args) {
+        // Row initialize
+        MenuRow[] rows = new MenuRow[]{
+                new MenuRow("Exit", () -> main(null)),
+                new MenuRow("Swap", () -> IntByReference.main(null)),  // lambda style, () -> to point to Class.Method
+                new MenuRow("Matrix", () -> Matrix.main(null)),
+                new MenuRow("Number", () -> Number.main(null))
+        };
 
-class MyMethod_1 extends MyMethod
-{
-    public void run()
-    {
-        System.out.println("Hello, World of Monkeys!");
-    }
-}
+        // Menu construction
+        Menu menu = new Menu(rows);
 
-class MyMethod_2 extends MyMethod
-{
-    public void run()
-    {
-        Printy.main(null);
-    }
-}
+        // Run menu forever, exit condition contained in loop
+        while (true) {
+            System.out.println("Hacks Menu:");
+            // print rows
+            menu.print();
 
-class MyMethod_3 extends MyMethod
-{
-    public void run()
-    {
-        new MonkeyLoop().printPoem();
-}
+            // Scan for input
+            try {
+                Scanner sc = new Scanner(System.in);
+                int selection = sc.nextInt();
 
-
-class MyMethod_4 extends MyMethod
-{
-    public void run()
-    {
-        new MonkeyList().print();
-    }
-}
-
-
-class MyMethod_5 extends MyMethod
-{
-    public void run()
-    {
-        MonkeyList ml = new MonkeyList();
-        ml.print();
-        ml.printPoem();    
-}
-
-
-class MyMethod_6 extends MyMethod
-{
-    public void run()
-    {
-        Biny.main(null);
-
+                // menu action
+                try {
+                    MenuRow row = menu.get(selection);
+                    // stop menu condition
+                    if (row.getTitle().equals("Exit"))
+                        return;
+                    // run option
+                    row.run();
+                } catch (Exception e) {
+                    System.out.printf("Invalid selection %d\n", selection);
+                }
+            } catch (Exception e) {
+                System.out.println("Not a number");
+            }
+        }
     }
 }
 
 
-class MyMethod_7 extends MyMethod
-{
-    public void run()
-    {
-        Termy.main(null);
-    }
-}
+
 ```
 
 
