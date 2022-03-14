@@ -1,5 +1,13 @@
+Quick Links:
+Challenge 1: [Link]
+Challenge 2: [Link]
+Challenge 3: [Link]
+
 ## Challenge 1: Menu
+
 **Challenge:** Write a new/alternative menu using Java with a data structure, try, and catch. Here is a sample in Python, that work off an options list. List is formatted as {0: ["Title", Method]}. Instead of Method you may want pass an object and have a standard method to be run, perhaps have a late binding Class that abstracts a required method. Use your learning to figure out a dynamic menu, versus fixed content menu illustrated above.
+
+**Status:** Attempted
 
 ```java
 import java.util.Scanner; //java library for user input
@@ -205,7 +213,10 @@ class MyMethod_7 extends MyMethod
 
 
 ## Challenge 2: Pass-by-Value & Int-By-Value 
+
 **Challenge**: Write a Java Class with Method(s) to swap two numbers and add to Menu. Key learning 1: Pass-by-Value and Pass-by-Reference are two key concepts when passing parameters through code, to do a Swap you will need to consider changing value in the referenced objects. Key learning 2: Swap is a fundamental concept when sorting data. Key learning 3: start working with toString method, this method is used to represent data in Class using a formatted String. Here is some starter code on creating a Class to swap values by reference by creating your own data type...
+
+**Status:** Complete & running
 
 ```java
 
@@ -262,7 +273,10 @@ public class IntByReference {
 ```
 
 ## Challenge 3: Print Matrix (Keypad & Number Systems)
+
 **Challenge:** Write a Java program to print a formatted matrix in ways shown below, add to menu. Arrays and nested loops are fundamental to data structures. Key learning 1: use the toString method to format and output String, using toString is a common way to see the data inside and object. Key learning 2: college board requires familiarity with 2D-arrays, accessing cells using nested for loops is standard way to extract data from a matrix.
+
+**Status:** complete and running
 
 ```java
 public class Matrix {
