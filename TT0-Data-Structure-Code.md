@@ -242,7 +242,7 @@ public class IntByReference {
         return value; 
     }
     
-    //b is of type IntByReferece but value is of type int, so we can't assign b the value of value
+    //b is of type IntByReferece but value is of type int and is a private variable, so we can't directly assign b to value.
     //so...create a setValue method 
     public void setValue(int num) {  
         value = num;
