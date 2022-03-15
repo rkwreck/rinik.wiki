@@ -10,6 +10,8 @@ Challenge 3 (complete): [Link](https://github.com/rkwreck/rinik/wiki/TT0-Data-St
 
 **Challenge:** Write a new/alternative menu using Java with a data structure, try, and catch. Here is a sample in Python, that work off an options list. List is formatted as {0: ["Title", Method]}. Instead of Method you may want pass an object and have a standard method to be run, perhaps have a late binding Class that abstracts a required method. Use your learning to figure out a dynamic menu, versus fixed content menu illustrated above.
 
+**Status:** Attempted
+
 
 ```java
 
